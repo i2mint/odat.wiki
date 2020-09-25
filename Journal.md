@@ -1,6 +1,17 @@
 
 # Friday Sep 25 2020
 
+word2vec. Found pre-trained data (many languages). 
+
+grub: quick and easy tfidf approach to search
+
+For search, looking into:
+- word2vec
+- tfidf
+- query expansion
+- the problem of nested entities (will ask stackoverflow (nlp/text_mining)
+
+
 New pip installable packages:
 - [Haggle](https://github.com/otosense/haggle)
 A simple (py2store) facade to Kaggle data. Pip installable. 
